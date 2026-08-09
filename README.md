@@ -13,4 +13,4 @@ This repository contains RTL designs, testbenches, and simulation verification f
 1. **D Flip-Flop:** Positive-edge triggered 1-bit memory element.
 2. **JK Flip-Flop:** Sequential logic element eliminating invalid state conditions with toggling capability.
 3. **4-Bit PIPO Register:** Parallel-In Parallel-Out 4-bit synchronous storage register.
-4. **4-Bit Synchronous Up-Counter:** 4-bit binary counter cycling from `0` to `15` ($2^4 = 16$ states) with active-high synchronous reset.
+4. **4-Bit Synchronous Up-Counter:** 4-bit binary counter cycling from `0` to `15` (2^4 = 16 states) with active-high synchronous reset.
